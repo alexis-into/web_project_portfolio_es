@@ -76,7 +76,7 @@ body {
   margin-top: 40px;
 }
 .perfil__texto {
-  padding-top: 89px !important;
+  padding-top: 89px;
 }
 .perfil__descripcion,
 .proyectos__tarjetas--descripcion {
@@ -207,4 +207,159 @@ body {
 }
 .proyectos__tarjetas--descripcion {
   margin-bottom: 30px;
+}
+/* TABLET */
+@media (max-width: 1023px) {
+  .contacto {
+    padding-top: 80px;
+    padding-bottom: 102px;
+  }
+  .container {
+    padding: 0 40px;
+  }
+  .perfil__nombre {
+    font-size: 58px;
+  }
+
+  .perfil__fotopersonal {
+    max-width: 216px;
+    object-fit: cover;
+    align-self: flex-start;
+  }
+
+  .habilidades__container {
+    gap: 40px;
+    justify-content: space-between;
+  }
+  .habilidades__titulo {
+    font-size: 40px;
+  }
+
+  .proyectos__container {
+    flex-direction: column;
+  }
+
+  .proyectos__tarjetas {
+    max-width: 100%;
+  }
+  .proyectos__titulo {
+    font-size: 40px;
+  }
+  .proyectos__tarjetas--titulo {
+    font-size: 24px;
+  }
+  .contacto__titulo {
+    font-size: 40px;
+  }
+}
+
+/* MÓVIL */
+@media (max-width: 767px) {
+  .container {
+    padding: 0 20px;
+  }
+
+  .perfil {
+    flex-direction: column;
+  }
+
+  .perfil__fotopersonal {
+    padding-top: 20px;
+    margin-top: 0;
+    width: 100%;
+    max-width: 100%;
+    height: 280px;
+    object-fit: cover;
+    order: -1;
+  }
+
+  .perfil__texto {
+    padding-top: 30px;
+  }
+
+  .perfil__nombre {
+    font-size: 36px;
+  }
+
+  .perfil__navegacion {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .habilidades__container {
+    gap: 53px;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+  .habilidades__titulo {
+    margin-top: 60px;
+    margin-bottom: 30px;
+    font-size: 28px;
+  }
+
+  .proyectos__tarjetas {
+    max-width: 100%;
+    width: 100%;
+  }
+  .proyectos__tarjetas__info {
+    padding: 20px;
+  }
+  .proyectos__titulo {
+    margin-top: 60px;
+    margin-bottom: 30px;
+    font-size: 28px;
+  }
+  .perfil__puesto-lenguajes {
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+  .perfil__navegacion--link {
+    display: inline-block;
+    background-size: 100% 5px;
+    width: fit-content;
+  }
+  .perfil__descripcion-perfil {
+    font-size: 16px;
+  }
+  .proyectos__tarjetas--titulo {
+    font-size: 20px;
+  }
+
+  .proyectos__tarjetas--descripcion {
+    font-size: 16px;
+  }
+  .proyectos__tarjetas--demo {
+    white-space: nowrap;
+    font-size: 16px;
+  }
+  .proyectos__tarjetas__links {
+    justify-content: space-between;
+  }
+  .contacto {
+    padding-top: 60px;
+    padding-bottom: 100px;
+  }
+  .contacto__imagen {
+    width: 24px;
+    height: 24px;
+  }
+  .contacto__iconos {
+    gap: 40px;
+  }
+  .proyectos__tarjetas--icono {
+    width: 20px;
+    height: 20px;
+  }
+  .habilidades__iconos--html,
+  .habilidades__iconos--css,
+  .habilidades__iconos--javascript,
+  .habilidades__iconos--git,
+  .habilidades__iconos--github,
+  .habilidades__iconos--chatgpt {
+    width: 30px;
+    height: 30px;
+  }
+  .contacto__titulo {
+    font-size: 28px;
+  }
 }
