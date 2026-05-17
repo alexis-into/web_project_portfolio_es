@@ -78,7 +78,6 @@ body {
 .perfil__texto {
   padding-top: 89px;
 }
-.perfil__descripcion,
 .proyectos__tarjetas--descripcion {
   font-size: 18px;
   font-family: "Open Sans", sans-serif;
@@ -200,6 +199,7 @@ body {
 }
 .contacto__correo {
   color: #6d6dff;
+  cursor: pointer;
 }
 .contacto__titulo {
   margin-top: 0px;
@@ -207,6 +207,23 @@ body {
 }
 .proyectos__tarjetas--descripcion {
   margin-bottom: 30px;
+}
+.contacto__titulo {
+  font-size: 28px;
+}
+.perfil__navegacion--link:hover {
+  opacity: 0.5;
+}
+
+.contacto__iconos__redes:hover {
+  opacity: 0.5;
+}
+
+.proyectos__tarjetas--demo:hover {
+  opacity: 0.5;
+}
+.contacto__correo:hover {
+  opacity: 0.5;
 }
 /* TABLET */
 @media (max-width: 1023px) {
@@ -358,8 +375,5 @@ body {
   .habilidades__iconos--chatgpt {
     width: 30px;
     height: 30px;
-  }
-  .contacto__titulo {
-    font-size: 28px;
   }
 }
