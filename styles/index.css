@@ -34,7 +34,8 @@
   font-style: normal;
 }
 
-<!-- RESET -- > * {
+/* RESET */
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -54,4 +55,156 @@ body {
   color: #ffffff;
   font-family: "Open Sans", sans-serif;
   font-size: 18px;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.perfil {
+  display: flex;
+  background: radial-gradient(
+    circle at 75% 50%,
+    rgba(109, 109, 255, 0.25) 0%,
+    transparent 30%
+  );
+  gap: 20px;
+}
+.perfil__fotopersonal {
+  max-width: 387px;
+  max-height: 500px;
+  margin-top: 40px;
+}
+.perfil__texto {
+  padding-top: 89px !important;
+}
+.perfil__descripcion,
+.proyectos__tarjetas--descripcion {
+  font-size: 18px;
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.5;
+}
+.perfil__descripcion-perfil {
+  margin-bottom: 30px;
+}
+.perfil__nombre {
+  font-family: "Archivo Black";
+  font-size: 72px;
+  margin-bottom: 15px;
+}
+.perfil__puesto-lenguajes {
+  font-family: "Open Sans", sans-serif;
+  font-size: 18px;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 30px;
+}
+.perfil__navegacion {
+  display: flex;
+  gap: 30px;
+}
+.perfil__navegacion--link {
+  text-decoration: none;
+  color: #ffffff;
+  padding-bottom: 10px;
+  background-image: linear-gradient(90deg, #4c1a97, #6d6dff);
+  background-size: 100% 5px;
+  background-position: bottom left;
+  background-repeat: no-repeat;
+}
+.habilidades__container {
+  display: flex;
+  gap: 180px;
+}
+.habilidades__titulo {
+  margin-top: 110px;
+  margin-bottom: 50px;
+}
+.proyectos__container {
+  display: flex;
+  gap: 20px;
+}
+.proyectos__titulo {
+  margin-top: 100px;
+  margin-bottom: 50px;
+}
+.proyectos__tarjetas {
+  max-width: 590px;
+  background-color: #1c1c1c;
+  display: flex;
+  flex-direction: column;
+}
+.proyectos__tarjetas--imagen-portada {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  display: block;
+}
+.proyectos__tarjetas__velo {
+  position: relative;
+}
+.proyectos__tarjetas__veloiconos {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  display: flex;
+  gap: 8px;
+}
+.proyectos__tarjetas--icono {
+  width: 40px;
+  height: 40px;
+}
+.proyectos__tarjetas__velo-degradado {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: linear-gradient(to bottom, transparent, rgba(0, 0, 0, 0.7));
+}
+.proyectos__tarjetas__info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  justify-content: space-between;
+  padding: 30px;
+}
+.proyectos__tarjetas__links {
+  display: flex;
+  gap: 20px;
+}
+.proyectos__tarjetas--demo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #6d6dff;
+}
+.proyectos__tarjetas--titulo {
+  margin-bottom: 20px;
+}
+.contacto {
+  background: radial-gradient(
+    circle at 50% 50%,
+    rgba(109, 109, 255, 0.3) 0%,
+    transparent 60%
+  );
+  background-color: #1e1e1e;
+  padding: 100px 0;
+  text-align: center;
+}
+.contacto__iconos {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 80px;
+}
+.contacto__correo {
+  color: #6d6dff;
+}
+.contacto__titulo {
+  margin-top: 0px;
+  margin-bottom: 20px;
+}
+.proyectos__tarjetas--descripcion {
+  margin-bottom: 30px;
 }
